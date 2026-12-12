@@ -1,0 +1,28 @@
+{
+  "selected_videos": 40,
+  "processed_videos": 40,
+  "processing_errors": 0,
+  "identities": 4,
+  "real_videos": 20,
+  "fake_videos": 20,
+  "forced_visual_threshold": 0.5,
+  "confusion_matrix": {
+    "TN": 2,
+    "FP": 18,
+    "FN": 6,
+    "TP": 14
+  },
+  "visual_accuracy": 0.4,
+  "balanced_accuracy": 0.39999999999999997,
+  "fake_precision": 0.4375,
+  "fake_recall": 0.7,
+  "fake_f1": 0.5384615384615384,
+  "roc_auc": 0.38,
+  "hybrid_decided_videos": 27,
+  "hybrid_abstentions": 13,
+  "hybrid_coverage": 0.675,
+  "hybrid_accuracy_among_decided": 0.4074074074074074,
+  "pulse_usable_videos": 0,
+  "median_processing_seconds": 5.165,
+  "interpretation": "Exploratory evaluation of a small, correlated subset. Not a general accuracy claim. No training or threshold tuning on these samples."
+}

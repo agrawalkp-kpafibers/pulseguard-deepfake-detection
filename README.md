@@ -6,20 +6,20 @@ Local academic prototype combining a pretrained face-image classifier with exper
 
 Double-click **Launch PulseGuard.cmd**. Keep the terminal open while using the app. It opens at http://localhost:8501. Stop it with Ctrl+C in the terminal. If already running, open the address directly instead of starting a second instance.
 
-Upload an MP4 containing one front-facing person. Start with 10-20 seconds, even lighting, limited movement, and approximately 30 fps. Select the analysis duration, then click **Analyse video**. Results include visual scores, skin-region overlays, pulse plots where available, quality warnings, and JSON/CSV downloads.
+Upload an MP4 containing one front-facing person. Start with 10–20 seconds, even lighting, limited movement, and approximately 30 fps. Select the analysis duration, then click **Analyse video**. Results include visual scores, skin-region overlays, pulse plots where available, quality warnings, and JSON/CSV downloads.
 
 The initial setup is already performed on this laptop. On a new Windows computer, install Python 3.12 and run `powershell -ExecutionPolicy Bypass -File Setup.ps1` from this directory. Initial setup needs internet and approximately 2 GB of space. Subsequent video analysis is local and uses cached model files; no video is sent to Hugging Face or Google.
 
 ## Scope and interpretation
 
 - Visual backbone: Dima806's ViT face image classifier, model revision pinned in `pulseguard/config.py`. Its model card identifies an Apache 2.0 license and warns about outdated training data. SafeTensors are loaded locally; remote model code is not executed.
-- Pulse method: POS over mean RGB signals from forehead and cheeks; 0.7-3 Hz band-pass; periodogram peaks and multi-segment coherence.
+- Pulse method: POS over mean RGB signals from forehead and cheeks; 0.7–3 Hz band-pass; periodogram peaks and multi-segment coherence.
 - Fusion: explicit evidence rules, not a trained hybrid classifier. Visual scores above 0.75 on most sampled frames flag potential manipulation. Scores below 0.25 on most frames indicate low visual suspicion, unless usable pulse evidence conflicts. Quality failures or intermediate visual evidence may produce inconclusive results. These thresholds are provisional.
 - Pulse quality gates are heuristic. They are sensitive to recording conditions and are not established deepfake classifiers.
 - The model was not trained by the student. Applying an image model to video frames does not establish video-detection accuracy. No benchmark accuracy or calibrated probability is claimed.
 - No detectable pulse does not imply a fake. A pulse can be inherited by a deepfake. Pulse peaks are not medical measurements.
 - Frozen clips produce an inconclusive video assessment even when the image model assigns a strong score.
-- The app samples the first 10-30 seconds only. Multiple-face frames are excluded. A clip with face changes/cuts is outside the intended single-person scope.
+- The app samples the first 10–30 seconds only. Multiple-face frames are excluded. A clip with face changes/cuts is outside the intended single-person scope.
 - No validated skin-tone fairness or generalisation claim is made.
 
 ## Files
@@ -50,7 +50,6 @@ Median processing time was 5.165 seconds per clip, excluding model loading. All 
 
 In a separate quality-handling check, one original/fake pair per subject was resized to 160 x 120 and encoded with MPEG4. All eight clips produced an inconclusive assessment because their detected faces were below the minimum size. This verifies a quality guard; it is not an accuracy score.
 
-Protocol, sample provenance, all per-video results and plots are under `evaluation/`. `scripts/evaluate.py` reproduces the selected evaluation; `scripts/check_low_resolution.py` separately checks quality handling. The pretrained model was not retrained and thresholds were not tuned on these clips. Dataset license notices are preserved in `evaluation/data/`; raw research videos should not be bundled for redistribution with the project.
+The public repository includes the protocol, sample provenance, aggregate metrics and plots under `evaluation/`. Local per-video results and raw research videos are excluded from the public repository. `scripts/evaluate.py` reproduces the selected evaluation; `scripts/check_low_resolution.py` separately checks quality handling. The pretrained model was not retrained and thresholds were not tuned on these clips. Dataset license notices are preserved in `evaluation/data/` locally; raw research videos should not be bundled for redistribution with the project.
 
 The recommended next stage is model improvement and evaluation on additional held-out source subjects. The full report and 10-slide presentation remain pending user approval.
-

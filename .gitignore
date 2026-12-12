@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+models/
+evaluation/data/
+tmp/
+outputs/
+output/
+*.log
+.chart-data-*/
+.streamlit/secrets.toml
+.env
+.env.*
+project_status.json
+Vrushali dsw assignment 6.pdf
+Deepfake detection from your pulse how it works and how to build it.pdf
+PulseGuard_Kushagra_Agrawal.pptx
+PulseGuard_Report_Kushagra_Agrawal.docx
+evaluation/results/*_real.json
+evaluation/results/*_fake.json
+evaluation/results/all_results.json
+evaluation/results/results.csv
+scripts/build_report.py

@@ -1,0 +1,45 @@
+{
+  "purpose": "Small exploratory evaluation; not a representative benchmark or independent generalisation estimate",
+  "selection_rule": "First two alphabetically sorted female subject IDs and first two male subject IDs in DeepfakeTIMIT HQ; first five alphabetically sorted matching utterances for each subject",
+  "planned_size": "20 original videos plus 20 paired face-swapped videos across four subjects, if available",
+  "original_source": "https://www.conradsanderson.id.au/vidtimit/",
+  "fake_source": "https://zenodo.org/records/4068245",
+  "fps_original": 25,
+  "original_reconstruction": "Sequential original JPEG frames encoded losslessly with FFV1; original image compression remains",
+  "model": "dima806/deepfake_vs_real_image_detection",
+  "model_revision": "29e4cf9efc543845610045f6ba7e88e5cf9d9301",
+  "training": "None",
+  "threshold_tuning": "None on evaluation samples; retain existing prototype rules",
+  "forced_binary_baseline": "Mean visual fake score >= 0.5 is predicted fake",
+  "hybrid_mapping": "Potential manipulation -> fake, Low visual suspicion -> real, Inconclusive -> abstain",
+  "measures": [
+    "video-level confusion matrix",
+    "accuracy",
+    "balanced accuracy",
+    "fake precision",
+    "fake recall",
+    "F1",
+    "ROC AUC",
+    "abstention and decision coverage",
+    "accuracy among decided videos",
+    "pulse availability",
+    "processing time"
+  ],
+  "exclusions": "Never drop a sample for a wrong prediction; record processing errors and quality failures separately",
+  "limitations": [
+    "Four identities and correlated original/fake pairs",
+    "Old generation method",
+    "Original source JPEG compression and fake video encoding differ",
+    "Unknown overlap with pretrained model's training data",
+    "Most clips shorter than eight-second pulse requirement",
+    "No ground-truth pulse measurements"
+  ],
+  "actual_subject_ids": [
+    "fadg0",
+    "faks0",
+    "mccs0",
+    "mcem0"
+  ],
+  "source_access": "Serial HTTP byte-range reads from the original author archives; selected JPEG CRC checks verified by ZipFile",
+  "data_license": "DeepfakeTIMIT: CC BY-NC-ND 4.0 as stated on the official Zenodo record. VidTIMIT: original license preserved in evaluation/data/vidtimit_documentation.pdf"
+}

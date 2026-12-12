@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-26T13:48:45.817631+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "hardware": "AMD Ryzen 5 7535U; CPU inference; approximately 7.2 GB usable system RAM",
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.49.0",
+    "mediapipe": "0.10.21",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "opencv-contrib-python": "4.11.0.86",
+    "streamlit": "1.45.1",
+    "pyarrow": "19.0.1"
+  },
+  "source_files": {
+    "pulseguard/config.py": "8580304dca40665d13463ddb49ed622244469f8ac93ff0f86bce9b3bd503ab07",
+    "pulseguard/pipeline.py": "8864b0b17ef2aa6cd90cadb6b434728be3361ff3872bb79f5c4f4a2076ba6173",
+    "pulseguard/signals.py": "4987217b63ec14f49515a838904502513318994823a826644f50e0be0af3198d",
+    "pulseguard/visual.py": "edff7865e0ce828ecb6454bf46bc4b1d2b43520cca18ea02c3dab44084b76301",
+    "pulseguard/decision.py": "16befe044e3e362964a7b9ce2be97d61a5cfaf347d393e359f961f6ce97d3daa",
+    "evaluation/protocol.json": "9d9d3d5948847e9c4f75ea8d541eee85d567393bc5100d228e7cc8b331c775fc",
+    "scripts/evaluate.py": "8d535e2ad2edcad6dc3cf5fbb2e23f352b75f381a39e17cc50261904261d655d"
+  },
+  "input_hashes_verified": 40,
+  "timing_note": "Per-video timings exclude loading the pretrained model; videos processed sequentially."
+}

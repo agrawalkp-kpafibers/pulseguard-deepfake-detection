@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fadg0_sa1_real",
+    "label": "real",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 42.83280563354492,
+    "visual_score": 0.6856589213013649,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 6.23,
+    "error": null
+  },
+  {
+    "id": "fadg0_sa1_fake",
+    "label": "fake",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 43.8095588684082,
+    "visual_score": 0.6518613338470459,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 6.08,
+    "error": null
+  },
+  {
+    "id": "faks0_sa1_real",
+    "label": "real",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 48.16304397583008,
+    "visual_score": 0.9985443098204476,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 4.58,
+    "error": null
+  },
+  {
+    "id": "faks0_sa1_fake",
+    "label": "fake",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 47.3369026184082,
+    "visual_score": 0.9949474334716797,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 4.19,
+    "error": null
+  },
+  {
+    "id": "mccs0_sa1_real",
+    "label": "real",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 50.76119613647461,
+    "visual_score": 0.9807624965906143,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 4.57,
+    "error": null
+  },
+  {
+    "id": "mccs0_sa1_fake",
+    "label": "fake",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 51.079345703125,
+    "visual_score": 0.3154005240648985,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 4.64,
+    "error": null
+  },
+  {
+    "id": "mcem0_sa1_real",
+    "label": "real",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 48.572513580322266,
+    "visual_score": 0.9399300292134285,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 4.93,
+    "error": null
+  },
+  {
+    "id": "mcem0_sa1_fake",
+    "label": "fake",
+    "transform": "Resize to 160x120 with INTER_AREA and encode MPEG4 at source fps",
+    "assessment": "Inconclusive",
+    "reason": "Too few clear, usable face frames for a stable visual assessment.",
+    "face_width": 49.05825996398926,
+    "visual_score": 0.4963807500898838,
+    "pulse_status": "Unavailable",
+    "elapsed_seconds": 4.92,
+    "error": null
+  }
+]
