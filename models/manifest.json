@@ -1,0 +1,12 @@
+{
+  "visual_model": "dima806/deepfake_vs_real_image_detection",
+  "revision": "29e4cf9efc543845610045f6ba7e88e5cf9d9301",
+  "visual_license": "Apache-2.0 (publisher model card)",
+  "files": {
+    "models\\visual\\config.json": "11bf93504ca2fed8f285127f407b235739873a85d4ec182939a6f8faebb62d3d",
+    "models\\visual\\model.safetensors": "b38e7d3de2be44b224cb4cffe881a0c4b75f7283c5d4a2017fbadd58bd41fdef",
+    "models\\visual\\preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "models\\visual\\README.md": "d0c0726bee490677ed340a8be6fdcdc1605fddd4bd938dc91f6112775f06c862",
+    "models\\face_landmarker.task": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+  }
+}
